@@ -1,4 +1,4 @@
-* [My home page] (home)
+* [My home page] (Home)
 * Another hierarchy
     * [The beginning] (getting started)
 
